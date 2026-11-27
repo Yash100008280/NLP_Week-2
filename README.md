@@ -19,9 +19,7 @@ pip install -r requirements.txt
 NLP_W-2/
 ├── README.md
 ├── requirements.txt
-├── .gitignore
-└── notebooks/
-    ├── 01-Word2Vec.ipynb
-    ├── 02-NLP_Week2_.ipynb
-    └── 03-TextRepresentation.ipynb
+├── Word2Vec.ipynb
+├── NLP_Week2_.ipynb
+└── TextRepresentation.ipynb
 ```
